@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Record maxLength="45" timeout="10" playBeep="false" transcribe="true" trim="trim-silence"/>
+</Response>
